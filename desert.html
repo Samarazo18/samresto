@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jollibee - Dessert</title>
+    <link rel="stylesheet" href="style.css"> <!-- ero naman po yung link sa CSS file -->
+</head>
+<body>
+
+<!-- so dito po yung lalagyan ng gif background and image doo sa header-->
+<header class="header-container">
+    <div class="logo">
+        <img src="images/jollibee.gif" alt="Jollibee Logo"> <!-- Logo sa left -->
+    </div>
+<!-- eto naman po yung background gif-->
+    <div class="header-center">
+        <img src="images/jollibee_horizontal-logo_brandlogos.net_lrab6.png" alt="Jollibee Mascot"> <!-- Center banner -->
+    </div>
+<!-- eto naman po yung mga pindutan para mapunta doon sa mmga menus course-->
+    <div class="header-right">
+        <h1>Jollibee</h1>
+        <nav>
+            <a href="index.html">Main Course</a>
+            <a href="drinks.html">Drinks</a>
+            <a href="desert.html">Dessert</a>
+        </nav>
+    </div>
+</header>
+
+
+<!-- wrapper content po para sa gif  -->
+<div class="body-content">
+
+
+<!-- menu po -->
+<section class="menu">
+    <h2>Dessert</h2>
+
+    <!-- item 1-->
+    <div class="item">
+        <img src="images/uu.jfif" alt="Ube Mango Pie" class="item-img">
+        <div class="item-info">
+            <span>Ube Mango Pie (₱90)</span>
+            <input type="number" id="ubeQty" min="0" value="0">
+            <button onclick="addToCart('Ube Mango Pie', 90, 'ubeQty')">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- item2 -->
+    <div class="item">
+        <img src="images/pe.jfif" alt="Peach Mango Pie" class="item-img">
+        <div class="item-info">
+            <span>Peach Mango Pie (₱45)</span>
+            <input type="number" id="peachQty" min="0" value="0">
+            <button onclick="addToCart('Peach Mango Pie', 45, 'peachQty')">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- item 3 -->
+    <div class="item">
+        <img src="images/ss.jfif" alt="Chocolate Sundae" class="item-img">
+        <div class="item-info">
+            <span>Chocolate Sundae (₱70)</span>
+            <input type="number" id="sundaeQty" min="0" value="0">
+            <button onclick="addToCart('Chocolate Sundae', 70, 'sundaeQty')">Add to Cart</button>
+        </div>
+    </div>
+
+     <!--  dini displasy Cnaman po dito order nyo po-->
+    <div id="cart"></div>
+
+    <!-- an gdiscount naman po para sa mga senior -->
+    <div class="senior">
+        <label>
+            <input type="checkbox" id="seniorCheck"> Senior Citizen (12% Discount)
+        </label>
+    </div>
+
+    <!-- proceed button naman po  kung ready na po  -->
+    <button onclick="proceedOrder('seniorCheck','originalTotal','discountTotal','finalTotal')">
+        Proceed to Checkout
+    </button>
+
+    <!-- pinaka final na discount -->
+    <div class="totals">
+        <p>Original Total: ₱<span id="originalTotal">0</span></p>
+        <p>Discount: ₱<span id="discountTotal">0</span></p>
+        <p>Final Total: ₱<span id="finalTotal">0</span></p>
+    </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>

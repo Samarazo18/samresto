@@ -1,0 +1,120 @@
+/* general body pho */
+body {
+    font-family: Arial, sans-serif; /* font style */
+    background-color: #fff4e6; /* light warm background */
+    margin: 0;
+    color: #333;
+}
+
+/* for header po */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f9595e; /* Jollibee red */
+    padding: 15px 40px;
+    color: white;
+}
+
+.header-container img {
+    display: block;
+}
+
+.header-center img {
+    width: 200px; /* center banner width */
+}
+
+
+
+nav a {
+    color: #ffd100; /* Jollibee yellow */
+    margin: 0 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* menus*/
+.menu {
+    max-width: 700px; /* center menu */
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff8f0; /* light warm bg */
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* for items po*/
+.item {
+    display: flex; /* image left, info right */
+    align-items: center;
+    margin: 15px 0;
+    gap: 15px;
+}
+
+/* image */
+.item-img {
+    width: 120px;
+    height: 80px;
+    object-fit: cover; /* auto adjust and crop */
+    border-radius: 10px;
+    transition: all 0.3s ease; /* smooth hover */
+}
+
+/* ===== IMAGE HOVER ===== */
+.item-img:hover {
+    transform: scale(1.1); /* auto zoom on hover */
+}
+
+/* infos naman po for item*/
+.item-info {
+    display: flex;
+    flex-direction: column; /* stack span, input, button */
+    gap: 5px;
+}
+
+/* input */
+input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* buttons poi */
+button {
+    width: 150px;
+    padding: 8px;
+    background-color: #e41f26; /* red */
+    color: #ffd100; /* yellow */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #c2181c; /* darker red */
+}
+
+/*  carts and totals  po*/
+#cart, .totals {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+#cart h3 {
+    margin-bottom: 10px;
+}
+
+/* para po ma adjust yung back gorund na gif */
+.body-content {
+    background: url('images/gif.gif') no-repeat center center; /* GIF path */
+    background-size: cover; /* auto-adjust GIF para sakto sa container */
+    background-attachment: fixed; /* para di mag-scroll, GIF stays in place */
+    padding: 20px; /* konting space sa loob */
+    border-radius: 12px; /* optional: rounded edges */
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Jollibee - Main Course</title>
+    <link rel="stylesheet" href="style.css"> <!-- ero naman po yung link sa CSS file -->
+</head>
+<body>
+
+<!-- so dito po yung lalagyan ng gif background and image doo sa header-->
+<header class="header-container">
+    <div class="logo">
+        <img src="images/jollibee.gif" alt="Jollibee Logo"> <!-- Logo sa left -->
+    </div>
+<!-- eto naman po yung background gif-->
+    <div class="header-center">
+        <img src="images/jollibee_horizontal-logo_brandlogos.net_lrab6.png" alt="Jollibee Mascot"> <!-- Center banner -->
+    </div>
+<!-- eto naman po yung mga pindutan para mapunta doon sa mmga menus course-->
+    <div class="header-right">
+        <h1>Jollibee</h1>
+        <nav>
+            <a href="index.html">Main Course</a>
+            <a href="drinks.html">Drinks</a>
+            <a href="desert.html">Dessert</a>
+        </nav>
+    </div>
+</header>
+
+
+<!-- wrapper content po para sa gif  -->
+<div class="body-content">
+
+<!-- heto naman po yung menu selection -->
+<section class="menu">
+    <h2>Main Course</h2>
+
+    <!--ITEM 1  -->
+    <div class="item">
+        <img src="images/c1.avif" alt="C1 Chicken" class="item-img"> <!-- image left -->
+        <div class="item-info">
+            <span>C1 Chicken Meal (₱99)</span>
+            <input type="number" id="c1Qty" min="0" value="0"> <!-- quantity input -->
+            <button onclick="addToCart('C1 Chicken Meal', 99, 'c1Qty')">Add to Cart</button> <!-- add button -->
+        </div>
+    </div>
+
+    <!--  ITEM 2  -->
+    <div class="item">
+        <img src="images/c2.avif" alt="C2 Chicken" class="item-img">
+        <div class="item-info">
+            <span>C2 Chicken & Fries (₱150)</span>
+            <input type="number" id="c2Qty" min="0" value="0">
+            <button onclick="addToCart('C2 Chicken & Fries', 150, 'c2Qty')">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- ITEM 3  -->
+    <div class="item">
+        <img src="images/c3.jpg" alt="C3 Spag Burger" class="item-img">
+        <div class="item-info">
+            <span>C3 Spag Burger (₱220)</span>
+            <input type="number" id="c3Qty" min="0" value="0">
+            <button onclick="addToCart('C3 Spag Burger', 220, 'c3Qty')">Add to Cart</button>
+        </div>
+    </div>
+
+    <!--  dini displasy Cnaman po dito order nyo po-->
+    <div id="cart"></div>
+
+    <!-- an gdiscount naman po para sa mga senior -->
+    <div class="senior">
+        <label>
+            <input type="checkbox" id="seniorCheck"> Senior Citizen (12% Discount)
+        </label>
+    </div>
+
+    <!-- proceed button naman po  kung ready na po  -->
+    <button onclick="proceedOrder('seniorCheck','originalTotal','discountTotal','finalTotal')">
+        Proceed to Checkout
+    </button>
+
+    <!-- pinaka final na discount -->
+    <div class="totals">
+        <p>Original Total: ₱<span id="originalTotal">0</span></p>
+        <p>Discount: ₱<span id="discountTotal">0</span></p>
+        <p>Final Total: ₱<span id="finalTotal">0</span></p>
+    </div>
+</section>
+
+<script src="script.js"></script> <!-- JS file -->
+</body>
+</html>
